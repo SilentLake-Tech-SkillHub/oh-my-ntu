@@ -1,11 +1,13 @@
 ---
 name: ntu-course-workflow
-description: Route NTU course-material tasks to the output-specific course skills for source files, assignments, pre-study notebooks and Tutorial collections, revision notes, quick references, recordings, exam briefings, and practice exams.
+description: Route NTU course-material tasks to the output-specific course skills for source files, assignments, pre-study notebooks and Tutorial collections, revision notes, quick references, recordings, exam briefings, and practice exams. Also route NTU library seat, monitor, PC and room booking requests and first-use introductions.
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
 ---
 
 # NTU 课程材料工作流
+
+用户明确首次加载 Oh-my-NTU（包括只说“加载 Oh-my-NTU”）、首次加载或调用图书馆预约、或要求重新加载预约功能时，先读取[图书馆设施预约](skills/【图书馆设施预约】ntu-library-booking/SKILL.md)并执行其首次汇报。座位、显示器、电脑、房间的查询、代订、定位或换位直接走该入口。仅加载或演示时汇报即可。
 
 **先确定本次任务的来源边界，再选择工作路径。** 用户要求检查、改写或重做已有本地学习成品时，先打开本地实体、原始材料、已有课堂证据和入口，按本次范围完成内容修复；不要自动扩大成课程平台巡检或重新下载。只有本次任务确需且获授权核实官方增量、补取缺失来源时，才进入平台。用户明确只用本地材料或不要访问官网时，完全在离线范围处理，缺口如实标注，不以默认流程覆盖用户选择。
 
